@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JCMD Analytics Dashboard</title>
+  <meta name="description" content="Supabase analytics dashboard for JCMD page visits and downloads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <style>
+    body { background: #f5f7fb; }
+    .analytics-header { padding: 32px 0 12px; }
+    .analytics-panel { display: none; }
+    .analytics-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .analytics-card { background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+    .analytics-card h3 { margin: 0 0 12px; font-size: 14px; text-transform: uppercase; letter-spacing: .12em; color: #6b7280; }
+    .analytics-card .value { font-size: 48px; font-weight: 700; color: #111827; }
+    .analytics-table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    .analytics-table th, .analytics-table td { padding: 12px 14px; border-bottom: 1px solid #e5e7eb; text-align: left; font-size: 14px; }
+    .analytics-table th { background: #f9fafb; color: #374151; font-weight: 700; }
+    .analytics-login-card { max-width: 420px; margin: 0 auto; }
+    .analytics-login-card .form-input, .analytics-login-card .form-submit { width: 100%; }
+    .analytics-login-card .form-group { margin-bottom: 16px; }
+    .analytics-login-card .analytics-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; }
+    .analytics-footer { margin-top: 32px; text-align: center; color: #6b7280; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main class="container" style="padding: 36px 24px 60px; max-width: 1200px;">
+    <div class="analytics-header">
+      <p class="section-label">JCMD Analytics</p>
+      <h1 class="section-title">Visitor & Download Reports</h1>
+      <p class="section-sub">Sign in with your Supabase admin account to view live page visit and download events.</p>
+    </div>
+
+    <div id="analytics-status" class="alert" style="display:none; margin-bottom: 20px;"></div>
+
+    <section id="analytics-login" class="analytics-panel" style="display:block;">
+      <div class="analytics-login-card card">
+        <h2>Admin sign in</h2>
+        <p>Enter your Supabase admin credentials to access the analytics dashboard.</p>
+        <form id="analytics-login-form">
+          <div class="form-group">
+            <label class="form-label" for="analytics-email">Email</label>
+            <input class="form-input" type="email" id="analytics-email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="analytics-password">Password</label>
+            <input class="form-input" type="password" id="analytics-password" required>
+          </div>
+          <button type="submit" class="form-submit btn btn-blue">Sign in</button>
+        </form>
+        <p class="analytics-footer">Need to configure Supabase? Edit <code>js/analytics.js</code> and set your project URL + anon key.</p>
+      </div>
+    </section>
+
+    <section id="analytics-dashboard" class="analytics-panel">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin-bottom:24px;">
+        <div>
+          <p class="section-label">Authenticated</p>
+          <h2 class="section-title">Analytics Dashboard</h2>
+          <p class="section-sub">Showing visitor and download metrics from Supabase.</p>
+          <div style="margin-top:8px; color:#6b7280;">Signed in as <strong id="analytics-user-email">admin</strong></div>
+        </div>
+        <button id="analytics-signout" class="btn btn-ghost">Sign out</button>
+      </div>
+
+      <div class="analytics-card-grid">
+        <div class="analytics-card">
+          <h3>Total Page Visits</h3>
+          <div id="analytics-visit-count" class="value">0</div>
+        </div>
+        <div class="analytics-card">
+          <h3>Total Downloads</h3>
+          <div id="analytics-download-count" class="value">0</div>
+        </div>
+      </div>
+
+      <div class="analytics-card" style="margin-bottom:24px;">
+        <h3>Top Visited Pages</h3>
+        <table class="analytics-table">
+          <thead><tr><th>Page</th><th>Count</th></tr></thead>
+          <tbody id="analytics-pages-table"><tr><td colspan="2">Loading...</td></tr></tbody>
+        </table>
+      </div>
+
+      <div class="analytics-card" style="margin-bottom:24px;">
+        <h3>Top Downloaded Files</h3>
+        <table class="analytics-table">
+          <thead><tr><th>File</th><th>Count</th></tr></thead>
+          <tbody id="analytics-files-table"><tr><td colspan="2">Loading...</td></tr></tbody>
+        </table>
+      </div>
+
+      <div class="analytics-card" style="margin-bottom:24px;">
+        <h3>Recent Page Visits</h3>
+        <table class="analytics-table">
+          <thead><tr><th>When</th><th>Page</th><th>Referrer</th></tr></thead>
+          <tbody id="analytics-recent-visits"><tr><td colspan="3">Loading...</td></tr></tbody>
+        </table>
+      </div>
+
+      <div class="analytics-card" style="margin-bottom:24px;">
+        <h3>Recent Downloads</h3>
+        <table class="analytics-table">
+          <thead><tr><th>When</th><th>File</th><th>Page</th></tr></thead>
+          <tbody id="analytics-recent-downloads"><tr><td colspan="3">Loading...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="analytics-missing-config" class="analytics-panel">
+      <div class="card">
+        <h3>Supabase Analytics Not Configured</h3>
+        <p>To enable this page, set your Supabase project URL and anon key in <code>js/analytics.js</code>, then re-open this page.</p>
+        <p>After configuration, any visitor to the landing page will be logged into the <strong>page_visits</strong> table, and LMS download clicks will be logged into the <strong>download_events</strong> table.</p>
+      </div>
+    </section>
+
+    <p class="analytics-footer">Analytics dashboard created for JCMD Supabase tracking. Use Supabase Auth admin credentials to sign in.</p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="js/analytics.js?v=2"></script>
+</body>
+</html>

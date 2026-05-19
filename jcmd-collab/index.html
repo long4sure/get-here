@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JCMD — Custom Software, Free ERP, and High-Speed Websites in Calamba</title>
+  <meta name="description" content="JCMD builds custom offline software, free simulated ERP systems, and modern, high-speed websites for small businesses in Calamba City, Laguna. 100% free and open-source.">
+  <meta name="keywords" content="JCMD, custom software Laguna, free ERP Calamba, offline POS system Philippines, web developer Calamba City, local business web design, open source software Laguna, Library Management System java">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jcmd.online/">
+  <meta property="og:title" content="JCMD — Custom Software, Free ERP, and High-Speed Websites">
+  <meta property="og:description" content="JCMD builds custom offline software, free simulated ERP systems, and modern, high-speed websites for small businesses in Calamba City, Laguna. 100% free and open-source.">
+  <meta property="og:image" content="https://jcmd.online/assets/meta-cover.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://jcmd.online/">
+  <meta property="twitter:title" content="JCMD — Custom Software, Free ERP, and High-Speed Websites">
+  <meta property="twitter:description" content="JCMD builds custom offline software, free simulated ERP systems, and modern, high-speed websites for small businesses in Calamba City, Laguna. 100% free and open-source.">
+  <meta property="twitter:image" content="https://jcmd.online/assets/meta-cover.jpg">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://jcmd.online/">
+
+  <!-- Favicon / Apple Touch Icon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  
+  <!-- Structured Data JSON-LD (SEO Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "JCMD",
+    "image": "https://jcmd.online/assets/meta-cover.jpg",
+    "@id": "https://jcmd.online/#service",
+    "url": "https://jcmd.online/",
+    "telephone": "+639614975156",
+    "priceRange": "₱0 (Free & Open Source)",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Purok 4, Asia 2, Brgy. Canlubang",
+      "addressLocality": "Calamba City",
+      "addressRegion": "Laguna",
+      "postalCode": "4027",
+      "addressCountry": "PH"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 14.2167,
+      "longitude": 121.1167
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "08:00",
+      "closes": "21:00"
+    },
+    "sameAs": [
+      "https://www.facebook.com/jeromemisa2020/"
+    ],
+    "description": "JCMD builds custom offline software, free simulated ERP systems, and modern, high-speed websites for small businesses in Calamba City, Laguna.",
+    "areaServed": [
+      {
+        "@type": "AdministrativeArea",
+        "name": "Calamba City"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Laguna"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══ -->
+  <nav id="main-nav">
+    <div class="nav-brand" onclick="scrollToSection('home')">
+      <svg class="logo-svg" viewBox="0 0 160 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 130px; height: 32px; display: block; overflow: visible;">
+        <!-- Modern stylish tech diamond lettermark -->
+        <path d="M12 2L2 18L12 34L22 18L12 2Z" fill="url(#logo-grad-1)"/>
+        <path d="M22 6L14 18L22 30L30 18L22 6Z" fill="url(#logo-grad-2)" opacity="0.85"/>
+        <text x="38" y="25" font-family="'Inter', sans-serif" font-size="16" font-weight="800" fill="#1A1A1A" letter-spacing="1">JCMD</text>
+        <text x="88" y="25" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#4A90D9" letter-spacing="3">LABS</text>
+        <defs>
+          <linearGradient id="logo-grad-1" x1="2" y1="18" x2="22" y2="18" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#1A1A1A"/>
+            <stop offset="100%" stop-color="#357ABD"/>
+          </linearGradient>
+          <linearGradient id="logo-grad-2" x1="14" y1="18" x2="30" y2="18" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#4A90D9"/>
+            <stop offset="100%" stop-color="#82B1FF"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <div class="nav-links">
+      <button class="nav-link" onclick="scrollToSection('about')">About</button>
+      <button class="nav-link" onclick="scrollToSection('demos')">ERP Systems</button>
+      <button class="nav-link" onclick="scrollToSection('custom')">Custom Apps</button>
+      <button class="nav-link" onclick="scrollToSection('web')">Web Design</button>
+      <button class="nav-link" onclick="scrollToSection('faq')">FAQ</button>
+      <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+      <button class="nav-cta" onclick="openLmsModal()"><i class="ti ti-download"></i> Download LMS</button>
+      <button class="nav-cta" onclick="window.location.href='analytics.html'"><i class="ti ti-lock"></i> Login</button>
+    </div>
+    <button class="nav-ham" id="nav-ham" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- ══ MOBILE NAVIGATION PANEL ══ -->
+  <div id="mobile-nav-panel" class="nav-mobile">
+    <button class="nav-link" onclick="scrollToSection('about')">About</button>
+    <button class="nav-link" onclick="scrollToSection('demos')">ERP Systems</button>
+    <button class="nav-link" onclick="scrollToSection('custom')">Custom Apps</button>
+    <button class="nav-link" onclick="scrollToSection('web')">Web Design</button>
+    <button class="nav-link" onclick="scrollToSection('faq')">FAQ</button>
+    <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+    <button class="nav-cta" onclick="openLmsModal()"><i class="ti ti-download"></i> Download LMS</button>
+    <button class="nav-cta" onclick="window.location.href='analytics.html'"><i class="ti ti-lock"></i> Login</button>
+  </div>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" id="home">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+
+    <div class="hero-badge reveal">
+      <div class="badge-dot"></div>
+      Free & Open-Source Projects &nbsp;·&nbsp; Calamba City, Laguna
+    </div>
+
+    <h1 class="hero-title reveal">
+      High-performance software,<br>
+      free ERP systems, and modern<br>
+      <span>websites for small businesses.</span>
+    </h1>
+
+    <p class="hero-desc reveal">
+      JCMD builds clean, open-source web solutions, simulated points-of-sale, and portable native tools to help local businesses automate daily operations and look incredibly professional online.
+    </p>
+
+    <div class="hero-btns reveal">
+      <button onclick="scrollToSection('demos')" class="btn btn-blue"><i class="ti ti-layout-dashboard"></i> Explore Demos</button>
+      <button onclick="scrollToSection('contact')" class="btn btn-ghost">Get in Touch →</button>
+    </div>
+
+    <div class="hero-stats reveal">
+      <div class="stat">
+        <div class="stat-num" data-count="4" data-suffix="">0</div>
+        <div class="stat-label">Free Templates</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="4" data-suffix="">0</div>
+        <div class="stat-label">Offline ERPs</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="100" data-suffix="%">0</div>
+        <div class="stat-label">Free & Open Source</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="24" data-suffix="h">0</div>
+        <div class="stat-label">Response Time</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══ ABOUT SECTION ══ -->
+  <section class="section" id="about">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="section-label reveal">About JCMD</p>
+        <h2 class="section-title reveal">Simple tools.<br>Helpful results.</h2>
+
+        <p class="reveal">
+          <strong>JCMD</strong> is a simple tech project based in Calamba City, Laguna. JCMD builds friendly websites and easy-to-use tools for local shops, cafes, and community organizations. Good software should be accessible to everyone, which is why everything built by JCMD is 100% free and open-source.
+        </p>
+        <p class="reveal">
+          JCMD focuses on making things simple: pages that open instantly on mobile phones, offline point-of-sale systems that run right in your browser, and straightforward guides. There is no need for expensive monthly subscriptions or complicated setups.
+        </p>
+        <p class="reveal">
+          Whether you run a neighborhood coffee shop, a family karinderya, a retail store, or a local club, JCMD is ready to help organize daily work and showcase services beautifully.
+        </p>
+      </div>
+
+      <div class="about-features-card reveal-s">
+        <div class="about-features-title">What you get with JCMD</div>
+        <div class="about-list">
+          <div class="about-item">
+            <span class="about-item-check"><i class="ti ti-check"></i></span>
+            Clean, mobile-friendly designs that fit any screen
+          </div>
+          <div class="about-item">
+            <span class="about-item-check"><i class="ti ti-check"></i></span>
+            Simple, lightweight files (CSS, JS, and HTML only)
+          </div>
+          <div class="about-item">
+            <span class="about-item-check"><i class="ti ti-check"></i></span>
+            Simulated database structures using browser local storage
+          </div>
+          <div class="about-item">
+            <span class="about-item-check"><i class="ti ti-check"></i></span>
+            Deployment setup on free high-performance hosting
+          </div>
+          <div class="about-item">
+            <span class="about-item-check"><i class="ti ti-check"></i></span>
+            Custom domains setup (e.g. yourbusiness.com)
+          </div>
+          <div class="about-item">
+            <span class="about-item-check"><i class="ti ti-check"></i></span>
+            Helpful launch support and open source code updates
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══ SECTION 1: FREE ERP & POS SYSTEMS ══ -->
+  <section class="section" id="demos">
+    <p class="section-label reveal">Free Operations Demos</p>
+    <h2 class="section-title reveal">Point of Sale & ERP Systems</h2>
+    <p class="section-sub reveal">
+      Experience JCMD's high-performance ERP dashboards built for local business models. Intercepting database calls with simulated local storage, these systems run completely offline right inside your browser!
+    </p>
+
+    <div class="card-grid">
+      
+      <!-- KarindERP -->
+      <div class="custom-card reveal-s">
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #FFF1F0 0%, #FFCCC7 100%);">
+          <i class="ti ti-tools-kitchen-2" style="font-size: 56px; color: #FF4D4F;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag erp">Free ERP · Food POS</span>
+          <div class="card-title">KarindERP</div>
+          <div class="card-desc">Designed specifically for local karinderyas and food stalls. Manage daily viand stocks, check out customer servings, log ingredient expenses, and save contacts.</div>
+          <div class="card-specs">
+            <span class="card-spec">POS Register</span>
+            <span class="card-spec">Viand Stock tracker</span>
+            <span class="card-spec">Expense Log</span>
+            <span class="card-spec">Offline Simulator</span>
+          </div>
+          <a href="demos/fastfood/dashboard.html" class="btn btn-primary card-action"><i class="ti ti-device-laptop"></i> Open Fastfood POS</a>
+        </div>
+      </div>
+
+      <!-- StoreERP -->
+      <div class="custom-card reveal-s">
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #EEF5FF 0%, #D0E2FF 100%);">
+          <i class="ti ti-building-store" style="font-size: 56px; color: #1C64F2;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag erp">Free ERP · Retail</span>
+          <div class="card-title">StoreERP</div>
+          <div class="card-desc">Sleek management system for retail operations and sari-sari stores. Aggregates inventory values, tracks purchase orders, flags low-stock items, and manages bills.</div>
+          <div class="card-specs">
+            <span class="card-spec">Low Stock Alerts</span>
+            <span class="card-spec">Purchase Orders</span>
+            <span class="card-spec">Retail Inventory</span>
+            <span class="card-spec">Contact Ledger</span>
+          </div>
+          <a href="demos/store/dashboard.html" class="btn btn-primary card-action"><i class="ti ti-device-laptop"></i> Open Store ERP</a>
+        </div>
+      </div>
+
+      <!-- CafePOS -->
+      <div class="custom-card reveal-s">
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #FEF7EC 0%, #FCE8CA 100%);">
+          <i class="ti ti-coffee" style="font-size: 56px; color: #B45309;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag erp">Free ERP · Cafe POS</span>
+          <div class="card-title">CafePOS</div>
+          <div class="card-desc">High-speed operations register for coffee shops. Seamless drink and menu categorization, instant sales processing, order histories, and simple expense reports.</div>
+          <div class="card-specs">
+            <span class="card-spec">Quick POS Register</span>
+            <span class="card-spec">Drinks Catalog</span>
+            <span class="card-spec">Sales Ledger</span>
+            <span class="card-spec">Interactive Mock</span>
+          </div>
+          <a href="demos/coffee/dashboard.html" class="btn btn-primary card-action"><i class="ti ti-device-laptop"></i> Open Coffee POS</a>
+        </div>
+      </div>
+
+      <!-- Brew & Bean -->
+      <div class="custom-card reveal-s">
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #F0FDF4 0%, #DCFCE7 100%);">
+          <i class="ti ti-chart-bar" style="font-size: 56px; color: #10B981;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag erp">Premium ERP · Analytics</span>
+          <div class="card-title">Brew & Bean Admin</div>
+          <div class="card-desc">The most advanced cafe operations suite. Handles relational order item records, dynamic staff directories, operational RPC procedures, and visual analytics dashboards.</div>
+          <div class="card-specs">
+            <span class="card-spec">Relational Database</span>
+            <span class="card-spec">Analytics Charts</span>
+            <span class="card-spec">Staff Directory</span>
+            <span class="card-spec">Procedural RPCs</span>
+          </div>
+          <a href="demos/brew-and-bean/index.html" class="btn btn-blue card-action"><i class="ti ti-chart-bar"></i> Launch Admin Panel</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══ SECTION 2: CUSTOM APPLICATIONS (LMS & MISA) ══ -->
+  <section class="section" id="custom">
+    <p class="section-label reveal">Custom Native & Web Applications</p>
+    <h2 class="section-title reveal">Bespoke Software Automation</h2>
+    <p class="section-sub reveal">
+      JCMD designs and packages fast, offline-friendly native desktop utilities and web-based P2P tools for specialized local services, institutional cataloging, and administrative workflows.
+    </p>
+
+    <div class="card-grid">
+
+      <!-- Library Management System (LMS) -->
+      <div class="custom-card reveal-s">
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #F5F5F4 0%, #E7E5E4 100%);">
+          <i class="ti ti-books" style="font-size: 56px; color: #78716C;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag app">Offline Native App · Java & SQLite</span>
+          <div class="card-title">Library Management System (LMS)</div>
+          <p class="card-desc">
+            A complete, portable school library circulation utility. Features book cataloging, borrower ledger records, active issue-return monitoring, real-time fine calculation engines, and simple offline operations. Packages with an embedded SQLite relational database—simply extract and launch on any Windows OS!
+          </p>
+          <div class="card-specs">
+            <span class="card-spec">Portable Batch EXE</span>
+            <span class="card-spec">Relational SQLite DB</span>
+            <span class="card-spec">Circulation Engine</span>
+            <span class="card-spec">Real-time Fine Calc</span>
+          </div>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: auto;">
+            <a href="https://github.com/long4sure/LMS-SSCR/releases/download/v2.1.0/LMS_Portable.zip" class="btn btn-blue" style="flex-grow: 1; justify-content: center;"><i class="ti ti-download"></i> Download LMS ZIP</a>
+            <button class="btn btn-ghost" onclick="openLmsModal()" style="flex-grow: 1; justify-content: center;"><i class="ti ti-info-circle"></i> Run Guide</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- MISA P2P Web Sharing -->
+      <div class="custom-card reveal-s">
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #F5F3FF 0%, #EDE9FE 100%);">
+          <i class="ti ti-video" style="font-size: 56px; color: #8B5CF6;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag app">Live Web Tool · P2P WebRTC</span>
+          <div class="card-title">MISA P2P Web Sharing</div>
+          <p class="card-desc">
+            A high-speed, browser-based peer-to-peer live media transfer platform. Connect devices instantly via unique room keys to transfer videos, photos, and large files directly with zero size limits, integrated chat, and robust encryption.
+          </p>
+          <div class="card-specs">
+            <span class="card-spec">Direct Peer-to-Peer</span>
+            <span class="card-spec">Zero File Size Limits</span>
+            <span class="card-spec">Encrypted Transfers</span>
+            <span class="card-spec">WebRTC Connections</span>
+          </div>
+          <a href="https://misa.jcmd.online/" target="_blank" rel="noopener" class="btn btn-blue card-action" style="margin-top: auto;"><i class="ti ti-external-link"></i> Launch Live Web App</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══ SECTION 3: WEBSITES & TEMPLATES SHOWCASE ══ -->
+  <section class="section" id="web">
+    <p class="section-label reveal">Professional Website Templates</p>
+    <h2 class="section-title reveal">Mobile-First Websites Showcase</h2>
+    <p class="section-sub reveal">
+      Handcrafted static website structures designed to establish online credibility and attract local customers. Deployed with free high-performance hosting on Netlify or GitHub Pages with zero subscription fees.
+    </p>
+
+    <!-- Templates -->
+    <p class="section-label reveal" style="margin-bottom: 1.5rem; letter-spacing: 0.05em; color: var(--hint);">Sample Business Templates</p>
+    <div class="card-grid" style="margin-bottom: 4rem;">
+
+      <!-- Cortado Coffee -->
+      <div class="custom-card reveal-s">
+        <div class="browser-frame">
+          <div class="browser-dots"><div class="browser-dot red"></div><div class="browser-dot yellow"></div><div class="browser-dot green"></div></div>
+          <div class="browser-address">cortado-coffee · JCMD Sample</div>
+        </div>
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #2A1508 0%, #5C3317 100%);">
+          <i class="ti ti-coffee" style="font-size: 56px; color: #D7CCC8;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag web">Website Template · Cafe</span>
+          <div class="card-title">Cortado Coffee</div>
+          <div class="card-desc">Warm editorial styling with custom SVG components, responsive menu structures, marquees, and dynamic contact sections.</div>
+          <a href="templates/brew-co/index.html" target="_blank" class="btn btn-ghost card-action">Launch Template Demo →</a>
+        </div>
+      </div>
+
+      <!-- Long & Polished -->
+      <div class="custom-card reveal-s">
+        <div class="browser-frame">
+          <div class="browser-dots"><div class="browser-dot red"></div><div class="browser-dot yellow"></div><div class="browser-dot green"></div></div>
+          <div class="browser-address">long-polished · JCMD Sample</div>
+        </div>
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #1A1410 0%, #3D2820 100%);">
+          <i class="ti ti-sparkles" style="font-size: 56px; color: #F472B6;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag web">Website Template · Beauty</span>
+          <div class="card-title">Long & Polished</div>
+          <div class="card-desc">Elegant, high-contrast serif editorial layout with asymmetric cards, services rosters, salon galleries, and testimonials.</div>
+          <a href="templates/shear-style/index.html" target="_blank" class="btn btn-ghost card-action">Launch Template Demo →</a>
+        </div>
+      </div>
+
+      <!-- Misa's Corner -->
+      <div class="custom-card reveal-s">
+        <div class="browser-frame">
+          <div class="browser-dots"><div class="browser-dot red"></div><div class="browser-dot yellow"></div><div class="browser-dot green"></div></div>
+          <div class="browser-address">misa-corner · JCMD Sample</div>
+        </div>
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #1A1208 0%, #3A2A08 100%);">
+          <i class="ti ti-basket" style="font-size: 56px; color: #F59E0B;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag web">Website Template · Retail</span>
+          <div class="card-title">Misa's Corner</div>
+          <div class="card-desc">Vibrant neighborhood retail vibe. Highlights product catalogs, localized promo sections, opening hours, and domain options.</div>
+          <a href="templates/corner-bites/index.html" target="_blank" class="btn btn-ghost card-action">Launch Template Demo →</a>
+        </div>
+      </div>
+
+      <!-- Long Live -->
+      <div class="custom-card reveal-s">
+        <div class="browser-frame">
+          <div class="browser-dots"><div class="browser-dot red"></div><div class="browser-dot yellow"></div><div class="browser-dot green"></div></div>
+          <div class="browser-address">long-live · JCMD Sample</div>
+        </div>
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #0A0608 0%, #1A0812 50%, #0C0814 100%);">
+          <i class="ti ti-music" style="font-size: 56px; color: #C084FC;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag web">Website Template · Media</span>
+          <div class="card-title">Long Live Showcase</div>
+          <div class="card-desc">Dark cinematic layout designed for media artists. Integrates audio showcases, show calendars, video features, and discographies.</div>
+          <a href="templates/music-artist/index.html" target="_blank" class="btn btn-ghost card-action">Launch Template Demo →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Live Client Deployments -->
+    <p class="section-label reveal" style="margin-bottom: 1.5rem; letter-spacing: 0.05em; color: var(--hint);">Live Client Deployments</p>
+    <div class="card-grid">
+
+      <!-- Asia 2 -->
+      <div class="custom-card reveal-s">
+        <div class="browser-frame">
+          <div class="browser-dots"><div class="browser-dot red"></div><div class="browser-dot yellow"></div><div class="browser-dot green"></div></div>
+          <div class="browser-address">long4sure.github.io/asia2chapter</div>
+        </div>
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #04080C 0%, #081428 50%, #060c1a 100%);">
+          <i class="ti ti-shield" style="font-size: 56px; color: #60A5FA;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag live">Deployed · Community Org</span>
+          <div class="card-title">Asia 2 Community Chapter</div>
+          <div class="card-desc">Complete organizational timeline, history catalog, executive structure grids, and responsive membership registers for Tau Gamma Phi.</div>
+          <a href="https://long4sure.github.io/asia2chapter/" target="_blank" rel="noopener" class="btn btn-primary card-action">Visit Live Site <i class="ti ti-external-link"></i></a>
+        </div>
+      </div>
+
+      <!-- JCMD Portfolio -->
+      <div class="custom-card reveal-s">
+        <div class="browser-frame">
+          <div class="browser-dots"><div class="browser-dot red"></div><div class="browser-dot yellow"></div><div class="browser-dot green"></div></div>
+          <div class="browser-address">long4sure.github.io/my-webdev-portfolio</div>
+        </div>
+        <div class="card-top-preview" style="background: linear-gradient(135deg, #06060E 0%, #0D0D20 50%, #080812 100%);">
+          <i class="ti ti-device-laptop" style="font-size: 56px; color: #818CF8;"></i>
+        </div>
+        <div class="card-body">
+          <span class="card-tag live">Deployed · Developer Portfolio</span>
+          <div class="card-title">JCMD — Developer Showcase</div>
+          <div class="card-desc">A comprehensive, high-fidelity developer portfolio showcase featuring active enquiry forms and dynamic layout structures.</div>
+          <a href="https://long4sure.github.io/my-webdev-portfolio/" target="_blank" rel="noopener" class="btn btn-primary card-action">Visit Live Site <i class="ti ti-external-link"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══ SECTION 4: SERVICES & PROCESS ══ -->
+  <section class="section" id="services">
+    <p class="section-label reveal">What JCMD Builds</p>
+    <h2 class="section-title reveal">Bespoke Local Dev Services</h2>
+    <p class="section-sub reveal">
+      JCMD builds clean, robust operational utilities and static websites customized for small enterprises looking to organize sales data and look extremely modern online.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card reveal-s">
+        <div class="service-icon"><i class="ti ti-tools-kitchen-2"></i></div>
+        <div class="service-name">Cafes & Dining Sites</div>
+        <div class="service-desc">Clean digital menu boards, operating schedules, map locations, contact listings, and call-to-order messenger hooks.</div>
+      </div>
+      <div class="service-card reveal-s">
+        <div class="service-icon"><i class="ti ti-scissors"></i></div>
+        <div class="service-name">Salons & Spas</div>
+        <div class="service-desc">Detailed pricing grids, service rosters, customer reviews, team portfolios, and direct appointment integrations.</div>
+      </div>
+      <div class="service-card reveal-s">
+        <div class="service-icon"><i class="ti ti-box"></i></div>
+        <div class="service-name">Retail & Sari-sari Stores</div>
+        <div class="service-desc">Product listings showcasing available goods, catalog search bars, supplier directory lists, and domain configurations.</div>
+      </div>
+      <div class="service-card reveal-s">
+        <div class="service-icon"><i class="ti ti-device-laptop"></i></div>
+        <div class="service-name">Custom Desktop Apps</div>
+        <div class="service-desc">Compact native database programs (such as libraries, cash registers) running completely portable and offline via SQLite.</div>
+      </div>
+    </div>
+
+    <!-- Process -->
+    <div style="margin-top: 5rem;">
+      <p class="section-label reveal">The JCMD Workflow</p>
+      <h2 class="section-title reveal">From Outline to Deployed System in 7 Days</h2>
+      <p class="section-sub reveal">A straightforward, rapid software prototyping flow with zero complicated technical jargon.</p>
+      
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <div class="step-num">01</div>
+          <div class="step-title">Scope Session</div>
+          <div class="step-desc">JCMD discusses your business needs, inventory formats, and template styling. 30-min online or in-person sync.</div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">02</div>
+          <div class="step-title">Resource File</div>
+          <div class="step-desc">You share your menu lists, logo files, text descriptions, and photos. Normal mobile shots work perfectly!</div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">03</div>
+          <div class="step-title">System Build</div>
+          <div class="step-desc">JCMD writes and deploys the first layout in 5-7 days. You receive an active staging link to test every button.</div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">04</div>
+          <div class="step-title">Review & Refine</div>
+          <div class="step-desc">Includes two full iterations of minor spacing, image, and copy updates until everything feels absolutely perfect.</div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">05</div>
+          <div class="step-title">Deploy & Support</div>
+          <div class="step-desc">Your site goes live under your domain with free hosting. JCMD remains available for 30 days of free post-launch support.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══ SECTION 5: FAQ ACCORDION ══ -->
+  <section class="section" id="faq">
+    <p class="section-label reveal">FAQ</p>
+    <h2 class="section-title reveal">Common Questions</h2>
+    
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <div class="faq-q">Are the POS registers and ERP demos completely free? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Yes! The Point-of-Sale registers, general retail directories, and the Brew & Bean cafe dashboards are open-source and free to launch directly in your browser. JCMD created a local storage database simulator so you can catalog items and process orders locally without paying any backend hosting fees.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How does the Library Management System (LMS) work? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">The LMS is a native, offline-capable desktop cataloging and lending system built in Java. It packages all files, launchers, and a local SQLite database into a single compact folder. You simply download the portable ZIP, extract it, and click launch—no server, internet, or databases configuration required.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is the website hosting truly free? Are there any hidden fees? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Absolutely no catch. Static HTML/CSS/JS websites contain no server-side compilation, meaning platforms like GitHub Pages and Netlify host them completely free of charge. The only yearly cost is a custom web domain (e.g. yourbusiness.com), which costs around ₱800–₱1,200 per year, paid directly to registrars like Namecheap.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can we add online ordering or real-time appointment bookings? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">JCMD builds clean static sites, which do not contain heavy database architectures for live online payment processing. Instead, JCMD configures simple, high-efficiency email inquiry forms, call-to-order triggers, and floating Facebook Messenger chat buttons which work exceptionally well for local businesses!</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are you based in Calamba City? Can we coordinate in person? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Yes! JCMD is based in Purok 4, Asia 2, Brgy. Canlubang, Calamba City, Laguna. JCMD is happy to coordinate directly to design systems with clients around Calamba and neighboring areas (Los Baños, Cabuyao, Santa Rosa). For clients elsewhere, everything can be handled smoothly via Messenger or email.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══ SECTION 6: CONTACT INQUIRY FORM ══ -->
+  <section class="section" id="contact">
+    <p class="section-label reveal">Get in Touch</p>
+    <h2 class="section-title reveal">Let's build your next<br>system together.</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info-panel reveal-l">
+        <div class="contact-info-title">Open for <span>new projects.</span></div>
+        <p class="contact-info-sub">Ready to streamline your operational databases or launch a modern site? Fill in the form or reach out directly. JCMD replies in 24 hours.</p>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="ti ti-map-pin"></i></div>
+          <span>Purok 4, Asia 2, Brgy. Canlubang<br>Calamba City, Laguna</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="ti ti-phone"></i></div>
+          <a href="tel:+639614975156">0961-497-5156</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="ti ti-mail"></i></div>
+          <a href="mailto:jeromemisa2020@gmail.com">jeromemisa2020@gmail.com</a>
+        </div>
+
+        <div class="contact-socials">
+          <a href="https://www.facebook.com/jeromemisa2020/" target="_blank" rel="noopener" class="btn btn-fb">
+            <i class="ti ti-brand-facebook"></i> Message on Facebook
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-panel reveal">
+        <p class="form-title">Send a Project Inquiry</p>
+        <form id="inquiry-form" action="https://formspree.io/f/xgodvrne" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New JCMD Website & App Inquiry">
+          <input type="hidden" name="_replyto" id="reply-email">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="q-name">Your Name *</label>
+              <input class="form-input" type="text" id="q-name" name="name" placeholder="Juan dela Cruz" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="q-phone">Phone / Viber *</label>
+              <input class="form-input" type="tel" id="q-phone" name="phone" placeholder="09XX XXX XXXX" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="q-email">Email Address *</label>
+            <input class="form-input" type="email" id="q-email" name="email" placeholder="juan@example.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="q-business">Business Name</label>
+            <input class="form-input" type="text" id="q-business" name="business" placeholder="e.g. Aling Nena's Sari-Sari">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="q-type">Type of Project *</label>
+            <select class="form-select" id="q-type" name="business_type" required>
+              <option value="" disabled selected>Select a project focus…</option>
+              <option>Free Simulated ERP setup (POS, Stock tracking)</option>
+              <option>Custom Portable Desktop Application (LMS, sqlite)</option>
+              <option>Custom Website (Cafe, Salon, Retail, Portfolio)</option>
+              <option>Other Operational Automation</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="q-message">Tell JCMD about your operational needs</label>
+            <textarea class="form-textarea" id="q-message" name="message" placeholder="Describe what you sell, your daily stock workflows, what pages you want your website to show, or any questions."></textarea>
+          </div>
+          <button class="form-submit" type="submit" id="q-submit">Send Inquiry →</button>
+          <p class="form-status" id="q-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-brand">
+      <svg style="width: 100px; height: 26px; display: block; overflow: visible;" viewBox="0 0 160 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2L2 18L12 34L22 18L12 2Z" fill="url(#logo-grad-footer-1)"/>
+        <path d="M22 6L14 18L22 30L30 18L22 6Z" fill="url(#logo-grad-footer-2)" opacity="0.85"/>
+        <text x="38" y="25" font-family="'Inter', sans-serif" font-size="16" font-weight="800" fill="#1A1A1A" letter-spacing="1">JCMD</text>
+        <text x="88" y="25" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#4A90D9" letter-spacing="3">LABS</text>
+        <defs>
+          <linearGradient id="logo-grad-footer-1" x1="2" y1="18" x2="22" y2="18" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#1A1A1A"/>
+            <stop offset="100%" stop-color="#357ABD"/>
+          </linearGradient>
+          <linearGradient id="logo-grad-footer-2" x1="14" y1="18" x2="30" y2="18" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#4A90D9"/>
+            <stop offset="100%" stop-color="#82B1FF"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <div class="footer-links">
+      <button onclick="scrollToSection('about')" style="background:none;border:none;cursor:pointer;color:var(--muted);font-size:12px;font-weight:500;">About</button>
+      <button onclick="scrollToSection('demos')" style="background:none;border:none;cursor:pointer;color:var(--muted);font-size:12px;font-weight:500;">ERP Demos</button>
+      <button onclick="scrollToSection('custom')" style="background:none;border:none;cursor:pointer;color:var(--muted);font-size:12px;font-weight:500;">Custom Apps</button>
+      <button onclick="scrollToSection('web')" style="background:none;border:none;cursor:pointer;color:var(--muted);font-size:12px;font-weight:500;">Web Showcase</button>
+      <button onclick="scrollToSection('faq')" style="background:none;border:none;cursor:pointer;color:var(--muted);font-size:12px;font-weight:500;">FAQ</button>
+      <button onclick="scrollToSection('contact')" style="background:none;border:none;cursor:pointer;color:var(--muted);font-size:12px;font-weight:500;">Contact</button>
+    </div>
+    <div class="footer-copy">© 2026 JCMD · Calamba City, Laguna</div>
+  </footer>
+
+  <!-- ══ GLASSY OVERLAY HELP INSTRUCTIONS MODAL (LMS) ══ -->
+  <div class="modal-overlay" id="lms-modal">
+    <div class="lms-modal">
+      <div class="modal-header">
+        <span class="modal-title"><i class="ti ti-info-circle"></i> LMS Run Instructions</span>
+        <button class="modal-close" onclick="closeLmsModal()"><i class="ti ti-x"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="steps-list">
+          <div class="modal-step">
+            <div class="modal-step-num">1</div>
+            <div>
+              <div class="modal-step-title">Download the Package</div>
+              <div class="modal-step-desc">Click the download button to grab the <code>LMS_Portable.zip</code> file.</div>
+            </div>
+          </div>
+          <div class="modal-step">
+            <div class="modal-step-num">2</div>
+            <div>
+              <div class="modal-step-title">Extract the Archive</div>
+              <div class="modal-step-desc">Extract the downloaded ZIP package to any folder on your local drive (like your Desktop).</div>
+            </div>
+          </div>
+          <div class="modal-step">
+            <div class="modal-step-num">3</div>
+            <div>
+              <div class="modal-step-title">Run the Application</div>
+              <div class="modal-step-desc">Open the extracted directory and double-click the <code>LMS_Launcher.bat</code> file or the <code>LMS.exe</code> launcher to run it instantly.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" onclick="closeLmsModal()">Close Instructions</button>
+        <a href="https://github.com/long4sure/LMS-SSCR/releases/download/v2.1.0/LMS_Portable.zip" class="btn btn-blue"><i class="ti ti-download"></i> Start Download</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
